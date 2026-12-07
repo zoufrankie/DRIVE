@@ -9,7 +9,7 @@ const prisma = new PrismaClient({ adapter });
 
 const FIRST_NAMES = ["John", "Sarah", "Mike", "Emma", "David", "Jessica", "Chris", "Amanda", "Robert", "Lisa", "Michael", "Jennifer", "Daniel", "Michelle", "Tom"];
 const LAST_NAMES = ["Smith", "Johnson", "Williams", "Brown", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez", "Anderson", "Taylor", "Thomas", "Moore", "Jackson"];
-
+ 
 const VEHICLES = [
   { make: "Toyota", model: "Camry", year: 2018, type: "Sedan", engine: "2.5L I4" },
   { make: "Honda", model: "Civic", year: 2020, type: "Sedan", engine: "2.0L I4" },
