@@ -6,7 +6,7 @@ import bcrypt from "bcryptjs";
 
 const dbPath = path.resolve(process.cwd(), "dev.db");
 
-const adapter = new PrismaBetterSqlite3({
+const adapter = new PrismaBetterSqlite3({ 
   url: `file:${dbPath}`,
 });
 
