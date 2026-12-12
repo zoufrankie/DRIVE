@@ -8,7 +8,7 @@ export default function DeleteButton({
   redirectTo,
   blocked,
 }: {
-  itemName: string;
+  itemName: string; 
   endpoint: string;
   redirectTo: string;
   blocked?: { reason: string };
