@@ -10,7 +10,7 @@ const adapter = new PrismaBetterSqlite3({
   url: `file:${dbPath}`,
 });
 
-export const prisma =
+export const prisma = 
   globalForPrisma.prisma ?? new PrismaClient({ adapter });
 
 if (process.env.NODE_ENV !== "production") globalForPrisma.prisma = prisma;
