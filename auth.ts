@@ -9,7 +9,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
   callbacks: {
     async redirect({ baseUrl }) {
       return `${baseUrl}/home`;
-    },
+    }, 
   },
   providers: [
     Credentials({
