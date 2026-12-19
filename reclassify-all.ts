@@ -10,7 +10,7 @@ const prisma = new PrismaClient({ adapter });
 const CLASSIFIER_URL = process.env.CLASSIFIER_URL ?? "http://localhost:8001";
 
 async function classify(text: string): Promise<string | null> {
-  if (!text.trim()) return null;
+  if (!text.trim()) return null; 
   try {
     const res = await fetch(`${CLASSIFIER_URL}/classify`, {
       method: "POST",
