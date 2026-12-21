@@ -8,7 +8,7 @@ const adapter = new PrismaBetterSqlite3({ url: `file:${dbPath}` });
 const prisma = new PrismaClient({ adapter });
  
 const CLASSIFIER_URL = process.env.CLASSIFIER_URL ?? "http://localhost:8001";
-
+ 
 async function classify(text: string): Promise<string | null> {
   if (!text.trim()) return null; 
   try {
