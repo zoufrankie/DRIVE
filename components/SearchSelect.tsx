@@ -8,7 +8,7 @@ export default function SearchSelect({
   value,
   onChange,
   placeholder = "Type to search…",
-  emptyText = "No matches",
+  emptyText = "No matches", 
 }: {
   options: Option[]; 
   value: string;
