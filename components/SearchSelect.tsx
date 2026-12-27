@@ -10,7 +10,7 @@ export default function SearchSelect({
   placeholder = "Type to search…",
   emptyText = "No matches",
 }: {
-  options: Option[];
+  options: Option[]; 
   value: string;
   onChange: (id: string) => void;
   placeholder?: string;
