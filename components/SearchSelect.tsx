@@ -11,7 +11,7 @@ export default function SearchSelect({
   emptyText = "No matches", 
 }: { 
   options: Option[]; 
-  value: string; 
+  value: string;  
   onChange: (id: string) => void;
   placeholder?: string;
   emptyText?: string;
