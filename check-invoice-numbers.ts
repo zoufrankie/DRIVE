@@ -11,7 +11,7 @@ async function main() {
   const all = await prisma.invoice.findMany({
     select: { id: true, number: true },
     orderBy: { number: "asc" },
-  });
+  }); 
 
   // Find invoices with fewer than 6 digits
   const short = all.filter((inv) => {
