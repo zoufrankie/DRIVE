@@ -6,7 +6,7 @@ import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
 const dbPath = path.resolve(process.cwd(), "dev.db");
 const adapter = new PrismaBetterSqlite3({ url: `file:${dbPath}` });
 const prisma = new PrismaClient({ adapter });
-
+ 
 async function main() {
   const all = await prisma.invoice.findMany({
     select: { id: true, number: true },
